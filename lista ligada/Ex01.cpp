@@ -173,7 +173,17 @@ void remove_at(int x) {
     int ans = 0;
     ll_int_node *current = this->first;
     if (x == 0) this->first = current->next;
+    while (ans != this->size()-1) {
     
+    if (ans == x-1){
+        current -> next = current->next->next;    
+        break;
+    }
+    else 
+        current = current->next;
+    ans += 1;
+    } 
+}
 }
 int contar_comuns(const std::vector<int>& Lista) {
     int comuns;
